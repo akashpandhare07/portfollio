@@ -39,7 +39,7 @@ LinkedIn:
 https://www.linkedin.com/in/akash-pandhare-666a47350
 
 Resume:
-https://drive.google.com/u/0/open?id=1vway1MA21Sj4A00Ntq-1YRegVgY3kzR1&usp=forms_web
+https://akashpandhare07.github.io/portfollio/Akash_Resume_Updated.pdf
 
 ## Run Locally
 
