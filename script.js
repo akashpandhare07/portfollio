@@ -35,56 +35,7 @@ const projects = {
     technologies: ["AI", "IoT"]
   },
 
-  restro: {
-    title: "SmartRestro",
-    category: "Restaurant Management SaaS",
-    overview: "SmartRestro is a multi-tenant hotel and restaurant management SaaS platform designed to simplify restaurant operations through a centralized digital system.",
-    problem: "Small and medium restaurants often manage menus, orders, billing and kitchen operations through disconnected processes.",
-    objective: "Develop a unified platform that helps restaurants manage their daily operations digitally.",
-    features: [
-      "Centralized Super Admin dashboard",
-      "Independent restaurant workspaces",
-      "QR-code digital menus",
-      "Digital order management",
-      "Billing and Razorpay payment integration",
-      "Real-time kitchen dashboard",
-      "Role-based staff management",
-      "Sales and revenue reporting",
-      "English, Hindi and Marathi support",
-      "Planned offline support using PWA and IndexedDB"
-    ],
-    technologies: [
-      "React.js", "TypeScript", "Vite", "Tailwind CSS",
-      "Node.js", "Express.js", "PostgreSQL",
-      "Prisma ORM", "Socket.IO", "Razorpay",
-      "PWA", "IndexedDB"
-    ],
-    status: "Project under development. Listed features and integrations are project specifications and should not be interpreted as all being implemented."
-  },
-
-  vehicle: {
-    title: "Advanced Vehicle Surveillance System",
-    category: "Computer Vision & AI",
-    overview: "An AI-powered vehicle surveillance system that processes recorded vehicle footage and uses automatic number plate recognition to identify and store vehicle registration numbers.",
-    problem: "Manually reviewing surveillance footage to identify vehicles and their number plates can be time-consuming.",
-    objective: "Automate number plate detection, recognition and storage to support traffic monitoring and security applications.",
-    features: [
-      "YOLOv5-based licence plate detection",
-      "Automatic number plate recognition (ANPR)",
-      "Image enhancement and noise reduction",
-      "OCR using EasyOCR and Tesseract",
-      "Text correction and format validation",
-      "Storage of plate numbers and metadata in MongoDB",
-      "Search and visual analysis through a web interface",
-      "Charts, maps and timelines of recorded sightings",
-      "94.2% licence plate detection accuracy as stated in the project resume"
-    ],
-    technologies: [
-      "Python", "YOLOv5", "EasyOCR",
-      "Tesseract", "MongoDB"
-    ]
-  }
-};
+  restro:{title:"SmartRestro",category:"Restaurant Management SaaS",overview:"A multi-tenant restaurant management SaaS for small and medium restaurants, cafés and hotels in India.",problem:"Small and medium restaurants often manage menus, orders, billing and kitchen operations through disconnected processes.",objective:"Bring ordering, kitchen, billing and analytics together in one role-based platform.",features:["QR digital menu with table number","Customer ordering","Kitchen display","Role-based logins: super admin, owner, waiter, billing and kitchen","Simple billing with WhatsApp bill","Analytics","Subscription plans with a 15-day free trial"],technologies:["React","TypeScript","Node.js","Express","PostgreSQL","Socket.IO"],link:"https://smartrestro-cu43.onrender.com"},quiz:{title:"AI Quiz Generator from Notes",category:"AI & EdTech",overview:"Generates quizzes from uploaded notes for Admin and Student users.",problem:"Turning study notes into structured, scheduled quizzes manually takes time.",objective:"Generate quizzes from notes with controlled access and proctoring checks.",features:["Quiz generation from uploaded notes","Admin and Student logins","Access-code quizzes","Proctoring checks","Scheduling","Attempt and warning proof","Email approvals and password resets"],technologies:["Flask","SQLite"],link:"https://ai-quiz-generator-h5he.onrender.com"}};
 
 const projectModal = document.getElementById("projectModal");
 const modalDetails = document.getElementById("modalDetails");
@@ -123,7 +74,7 @@ document.querySelectorAll("[data-project]").forEach(button => {
       <h3>Technology Stack</h3>
       <div class="tags">${technologyTags}</div>
 
-      ${project.status ? `<p class="project-status">${project.status}</p>` : ""}
+${project.link ? `<p><a class="project-live" href="${project.link}" target="_blank" rel="noopener">View Live Project ↗</a></p>` : ""}
     `;
 
     projectModal.classList.add("open");
