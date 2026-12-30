@@ -21,8 +21,8 @@ Expected Graduation: 2028
 ## Featured Projects
 
 1. Wild Animal Protection System
-2. SmartRestro
-3. Advanced Vehicle Surveillance System
+2. SmartRestro — multi-tenant restaurant management SaaS (React, TypeScript, Node.js, Express, PostgreSQL, Socket.IO). Live: https://smartrestro-cu43.onrender.com
+3. AI Quiz Generator from Notes — quiz generation from uploaded notes with Admin/Student logins and proctoring checks (Flask, SQLite). Live: https://ai-quiz-generator-h5he.onrender.com
 
 ## Internship Experience
 
